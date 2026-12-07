@@ -2,7 +2,7 @@
 
 I built data platforms, now agentic platforms. Focus: software factories as a service, agent permissions, retrieval, proactive actions, and human-in-the-loop orchestration.
 
-[atiklhy.fr](https://atiklhy.fr/en/) · [writing](https://atiklhy.fr/en/articles/) · [linkedin](https://www.linkedin.com/in/atik-l-0454b0b9) · [email](mailto:contact@binblok.com)
+[atiklhy.fr](https://atiklhy.fr/en/) · [writing](https://atiklhy.fr/en/articles/) · [linkedin](https://www.linkedin.com/in/atik-m-0454b0b9/) · [email](mailto:contact@binblok.com)
 
 ### Mine
 
