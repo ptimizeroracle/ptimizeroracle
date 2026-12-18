@@ -8,7 +8,7 @@ I built data platforms, now LLM inference and distributed serving systems: KV-ca
 
 - [llm-d-router](https://github.com/llm-d/llm-d-router/pulls?q=is%3Apr+is%3Amerged+author%3Aptimizeroracle) and [llm-d](https://github.com/llm-d/llm-d/pulls?q=is%3Apr+is%3Amerged+author%3Aptimizeroracle): KV-cache-aware inference routing & scheduling on Kubernetes (Go)
 - [vLLM AIBrix](https://github.com/vllm-project/aibrix/pulls?q=is%3Apr+is%3Amerged+author%3Aptimizeroracle): LLM gateway & routing (Go)
-- [Temporal ai-integrations](https://github.com/temporalio/ai-integrations/pulls?q=is%3Apr+is%3Amerged+author%3Aptimizeroracle): durable agent workflows (Python)
+- [Temporal sdk-python](https://github.com/temporalio/sdk-python/pulls?q=is%3Apr+is%3Amerged+author%3Aptimizeroracle) and [ai-integrations](https://github.com/temporalio/ai-integrations/pulls?q=is%3Apr+is%3Amerged+author%3Aptimizeroracle): durable agent workflows & async streaming (Python)
 - [Narwhals](https://github.com/narwhals-dev/narwhals/pulls?q=is%3Apr+is%3Amerged+author%3Aptimizeroracle), [pandas](https://github.com/pandas-dev/pandas/pulls?q=is%3Apr+is%3Amerged+author%3Aptimizeroracle), [ibis](https://github.com/ibis-project/ibis/pulls?q=is%3Apr+is%3Amerged+author%3Aptimizeroracle), [Great Expectations](https://github.com/fivetran/great_expectations/pulls?q=is%3Apr+is%3Amerged+author%3Aptimizeroracle), [OpenLineage](https://github.com/OpenLineage/OpenLineage/pulls?q=is%3Apr+is%3Amerged+author%3Aptimizeroracle), [iceberg-python](https://github.com/apache/iceberg-python/pulls?q=is%3Apr+is%3Amerged+author%3Aptimizeroracle): dataframes, data quality, lineage
 
 ### Selected measurements & fixes
